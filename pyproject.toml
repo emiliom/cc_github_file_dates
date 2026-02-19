@@ -1,0 +1,9 @@
+[project]
+name = "github-file-dates"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.13"
+dependencies = [
+    "gitpython>=3.1.46",
+    "pygithub>=2.8.1",
+]
