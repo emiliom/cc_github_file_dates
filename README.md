@@ -1,6 +1,6 @@
 # README - github_file_dates
 
-Extract the last-modified date (most recent commit) for all files in a directory of a GitHub repository or local git clone. Results are exported to CSV.
+Extract the last-modified date (most recent commit) for all files in a directory of a GitHub repository or local git clone. Export those results to a CSV file. Also count files by year when last modified and export those results to another CSV file.
 
 **Created with Claude Code.**
 
